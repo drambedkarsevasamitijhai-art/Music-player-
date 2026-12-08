@@ -1,0 +1,1232 @@
+[
+  {
+    "id": 1,
+    "title": "Sahiba",
+    "artist": "Aditya Rikhari",
+    "category": "Romantic"
+  },
+  {
+    "id": 2,
+    "title": "Humsafar",
+    "artist": "Akhil Sachdeva, Mansheel Gujral",
+    "category": "Romantic"
+  },
+  {
+    "id": 3,
+    "title": "Tera Ban Jaunga",
+    "artist": "Akhil Sachdeva, Tulsi Kumar",
+    "category": "Romantic"
+  },
+  {
+    "id": 4,
+    "title": "Heeriye",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 5,
+    "title": "Ranjha",
+    "artist": "Jasleen Royal, B Praak",
+    "category": "Romantic"
+  },
+  {
+    "id": 6,
+    "title": "Raataan Lambiyan",
+    "artist": "Jubin Nautiyal, Asees Kaur",
+    "category": "Romantic"
+  },
+  {
+    "id": 7,
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 8,
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 9,
+    "title": "Qaafirana",
+    "artist": "Arijit Singh, Nikhita Gandhi",
+    "category": "Romantic"
+  },
+  {
+    "id": 10,
+    "title": "Shayad",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 11,
+    "title": "Tum Se Hi",
+    "artist": "Mohit Chauhan",
+    "category": "Romantic"
+  },
+  {
+    "id": 12,
+    "title": "Pee Loon",
+    "artist": "Mohit Chauhan",
+    "category": "Romantic"
+  },
+  {
+    "id": 13,
+    "title": "Saibo",
+    "artist": "Shreya Ghoshal, Tochi Raina",
+    "category": "Romantic"
+  },
+  {
+    "id": 14,
+    "title": "Tu Hi Haqeeqat",
+    "artist": "Javed Ali",
+    "category": "Romantic"
+  },
+  {
+    "id": 15,
+    "title": "Zara Sa",
+    "artist": "KK",
+    "category": "Romantic"
+  },
+  {
+    "id": 16,
+    "title": "Tu Jaane Na",
+    "artist": "Atif Aslam",
+    "category": "Romantic"
+  },
+  {
+    "id": 17,
+    "title": "Pehli Nazar Mein",
+    "artist": "Atif Aslam",
+    "category": "Romantic"
+  },
+  {
+    "id": 18,
+    "title": "Tera Hone Laga Hoon",
+    "artist": "Atif Aslam, Alisha Chinai",
+    "category": "Romantic"
+  },
+  {
+    "id": 19,
+    "title": "Jeene Laga Hoon",
+    "artist": "Atif Aslam, Shreya Ghoshal",
+    "category": "Romantic"
+  },
+  {
+    "id": 20,
+    "title": "Dil Diyan Gallan",
+    "artist": "Atif Aslam",
+    "category": "Romantic"
+  },
+  {
+    "id": 21,
+    "title": "Tere Sang Yaara",
+    "artist": "Atif Aslam",
+    "category": "Romantic"
+  },
+  {
+    "id": 22,
+    "title": "O Saathi",
+    "artist": "Atif Aslam",
+    "category": "Romantic"
+  },
+  {
+    "id": 23,
+    "title": "Khairiyat",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 24,
+    "title": "Enna Sona",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 25,
+    "title": "Bolna",
+    "artist": "Arijit Singh, Asees Kaur",
+    "category": "Romantic"
+  },
+  {
+    "id": 26,
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "category": "Romantic"
+  },
+  {
+    "id": 27,
+    "title": "Hawayein",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 28,
+    "title": "Janam Janam",
+    "artist": "Arijit Singh, Antara Mitra",
+    "category": "Romantic"
+  },
+  {
+    "id": 29,
+    "title": "Gerua",
+    "artist": "Arijit Singh, Antara Mitra",
+    "category": "Romantic"
+  },
+  {
+    "id": 30,
+    "title": "Samjhawan",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "category": "Romantic"
+  },
+  {
+    "id": 31,
+    "title": "Muskurane",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 32,
+    "title": "Soch Na Sake",
+    "artist": "Arijit Singh, Tulsi Kumar",
+    "category": "Romantic"
+  },
+  {
+    "id": 33,
+    "title": "Sooraj Dooba Hain",
+    "artist": "Arijit Singh, Aditi Singh Sharma",
+    "category": "Romantic"
+  },
+  {
+    "id": 34,
+    "title": "Mast Magan",
+    "artist": "Arijit Singh, Chinmayi Sripada",
+    "category": "Romantic"
+  },
+  {
+    "id": 35,
+    "title": "Manwa Laage",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "category": "Romantic"
+  },
+  {
+    "id": 36,
+    "title": "Tose Naina",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 37,
+    "title": "Raabta",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 38,
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "category": "Romantic"
+  },
+  {
+    "id": 39,
+    "title": "Mere Sohneya",
+    "artist": "Sachet Tandon, Parampara Thakur",
+    "category": "Romantic"
+  },
+  {
+    "id": 40,
+    "title": "Pal Pal Dil Ke Paas",
+    "artist": "Arijit Singh, Parampara Thakur",
+    "category": "Romantic"
+  },
+  {
+    "id": 41,
+    "title": "Ve Maahi",
+    "artist": "Arijit Singh, Asees Kaur",
+    "category": "Romantic"
+  },
+  {
+    "id": 42,
+    "title": "Makhna",
+    "artist": "Tanishk Bagchi, Yasser Desai, Asees Kaur",
+    "category": "Romantic"
+  },
+  {
+    "id": 43,
+    "title": "Naino Ne Baandhi",
+    "artist": "Yasser Desai",
+    "category": "Romantic"
+  },
+  {
+    "id": 44,
+    "title": "Hue Bechain",
+    "artist": "Yasser Desai, Palak Muchhal",
+    "category": "Romantic"
+  },
+  {
+    "id": 45,
+    "title": "Jitni Dafa",
+    "artist": "Yasser Desai",
+    "category": "Romantic"
+  },
+  {
+    "id": 46,
+    "title": "Tujhe Kitna Chahein Aur",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 47,
+    "title": "Tum Hi Aana",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 48,
+    "title": "Lut Gaye",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 49,
+    "title": "Meri Aashiqui",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 50,
+    "title": "Taaron Ke Shehar",
+    "artist": "Neha Kakkar, Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 51,
+    "title": "Dil Chahte Ho",
+    "artist": "Jubin Nautiyal, Payal Dev",
+    "category": "Romantic"
+  },
+  {
+    "id": 52,
+    "title": "Main Jis Din Bhulaa Du",
+    "artist": "Jubin Nautiyal, Tulsi Kumar",
+    "category": "Romantic"
+  },
+  {
+    "id": 53,
+    "title": "Humnava Mere",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 54,
+    "title": "Kaabil Hoon",
+    "artist": "Jubin Nautiyal, Palak Muchhal",
+    "category": "Romantic"
+  },
+  {
+    "id": 55,
+    "title": "Bawara Mann",
+    "artist": "Jubin Nautiyal, Neeti Mohan",
+    "category": "Romantic"
+  },
+  {
+    "id": 56,
+    "title": "Phir Chala",
+    "artist": "Jubin Nautiyal",
+    "category": "Romantic"
+  },
+  {
+    "id": 57,
+    "title": "Kuch To Hai",
+    "artist": "Armaan Malik",
+    "category": "Romantic"
+  },
+  {
+    "id": 58,
+    "title": "Bol Do Na Zara",
+    "artist": "Armaan Malik",
+    "category": "Romantic"
+  },
+  {
+    "id": 59,
+    "title": "Main Rahoon Ya Na Rahoon",
+    "artist": "Armaan Malik",
+    "category": "Romantic"
+  },
+  {
+    "id": 60,
+    "title": "Wajah Tum Ho",
+    "artist": "Armaan Malik",
+    "category": "Romantic"
+  },
+  {
+    "id": 61,
+    "title": "Baarishein",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 62,
+    "title": "Alag Aasmaan",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 63,
+    "title": "Husn",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 64,
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 65,
+    "title": "Gul",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 66,
+    "title": "Mazaak",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 67,
+    "title": "Riha",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 68,
+    "title": "Mishri",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 69,
+    "title": "Maula",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 70,
+    "title": "Ocean",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 71,
+    "title": "Antariksh",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 72,
+    "title": "Arz Kiya Hai",
+    "artist": "Anuv Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 73,
+    "title": "Faasle",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 74,
+    "title": "Samjho Na",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 75,
+    "title": "Teri Yaad",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 76,
+    "title": "Paaro",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 77,
+    "title": "Aaj Mohabbat",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 78,
+    "title": "Kya Karein",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 79,
+    "title": "Nasamajh",
+    "artist": "Aditya Rikhari",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 80,
+    "title": "Kasoor",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 81,
+    "title": "Cold/Mess",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 82,
+    "title": "Kho Gaye Hum Kahan",
+    "artist": "Jasleen Royal, Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 83,
+    "title": "100 Words",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 84,
+    "title": "Tune Kaha",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 85,
+    "title": "Saanson Ki Mala",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 86,
+    "title": "Pyaar Ke Pal",
+    "artist": "Prateek Kuhad",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 87,
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 88,
+    "title": "Aaoge Tum Kabhi",
+    "artist": "The Local Train",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 89,
+    "title": "Dil Mere",
+    "artist": "The Local Train",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 90,
+    "title": "Khudi",
+    "artist": "The Local Train",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 91,
+    "title": "Vaaqif",
+    "artist": "The Local Train",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 92,
+    "title": "Tu Hai Kahan",
+    "artist": "AUR",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 93,
+    "title": "Shikayat",
+    "artist": "AUR",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 94,
+    "title": "Kabhi Kabhi",
+    "artist": "AUR",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 95,
+    "title": "Iraaday",
+    "artist": "Abdul Hannan, Rovalio",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 96,
+    "title": "Bikhra",
+    "artist": "Abdul Hannan, Rovalio",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 97,
+    "title": "Haaray",
+    "artist": "Abdul Hannan",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 98,
+    "title": "Siyah",
+    "artist": "Abdul Hannan",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 99,
+    "title": "Maand",
+    "artist": "Bayaan, Hasan Raheem, Rovalio",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 100,
+    "title": "Nahin Milta",
+    "artist": "Bayaan",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 101,
+    "title": "Teri Tasveer",
+    "artist": "Bayaan",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 102,
+    "title": "Jhol",
+    "artist": "Maanu, Annural Khalid",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 103,
+    "title": "Dooron Dooron",
+    "artist": "Paresh Pahuja",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 104,
+    "title": "Dekha Hi Nahi",
+    "artist": "Osho Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 105,
+    "title": "Khush Toh Hai Na",
+    "artist": "Osho Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 106,
+    "title": "Tu Aisa Kaise Hai",
+    "artist": "Osho Jain",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 107,
+    "title": "Haseen",
+    "artist": "Talwiinder",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 108,
+    "title": "Khayaal",
+    "artist": "Talwiinder",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 109,
+    "title": "Wishes",
+    "artist": "Hasan Raheem, Talwiinder",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 110,
+    "title": "Din Dhalay",
+    "artist": "Bayaan",
+    "category": "Indie Acoustic"
+  },
+  {
+    "id": 111,
+    "title": "Agar Tum Saath Ho",
+    "artist": "Alka Yagnik, Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 112,
+    "title": "Channa Mereya",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 113,
+    "title": "Tujhe Kitna Chahne Lage",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 114,
+    "title": "Phir Bhi Tumko Chaahunga",
+    "artist": "Arijit Singh, Shashaa Tirupati",
+    "category": "Sad"
+  },
+  {
+    "id": 115,
+    "title": "Hamari Adhuri Kahani",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 116,
+    "title": "Ae Dil Hai Mushkil",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 117,
+    "title": "Kabira",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "category": "Sad"
+  },
+  {
+    "id": 118,
+    "title": "Roke Na Ruke Naina",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 119,
+    "title": "Lambiyaan Si Judaiyaan",
+    "artist": "Arijit Singh, Shadab Faridi",
+    "category": "Sad"
+  },
+  {
+    "id": 120,
+    "title": "Naina",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 121,
+    "title": "Phir Le Aya Dil",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 122,
+    "title": "Judaai",
+    "artist": "Rekha Bhardwaj, Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 123,
+    "title": "Duaa",
+    "artist": "Nandini Srikar, Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 124,
+    "title": "Har Kisi Ko",
+    "artist": "Arijit Singh, Neeti Mohan",
+    "category": "Sad"
+  },
+  {
+    "id": 125,
+    "title": "Milne Hai Mujhse Aayi",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 126,
+    "title": "Bhula Dena",
+    "artist": "Mustafa Zahid",
+    "category": "Sad"
+  },
+  {
+    "id": 127,
+    "title": "Toh Phir Aao",
+    "artist": "Mustafa Zahid",
+    "category": "Sad"
+  },
+  {
+    "id": 128,
+    "title": "Tera Mera Rishta",
+    "artist": "Mustafa Zahid",
+    "category": "Sad"
+  },
+  {
+    "id": 129,
+    "title": "Zaroorat",
+    "artist": "Mustafa Zahid",
+    "category": "Sad"
+  },
+  {
+    "id": 130,
+    "title": "Banjara",
+    "artist": "Mohammed Irfan",
+    "category": "Sad"
+  },
+  {
+    "id": 131,
+    "title": "Phir Mohabbat",
+    "artist": "Mohammed Irfan, Arijit Singh, Saim Bhat",
+    "category": "Sad"
+  },
+  {
+    "id": 132,
+    "title": "Baarish",
+    "artist": "Mohammed Irfan, Gajendra Verma",
+    "category": "Sad"
+  },
+  {
+    "id": 133,
+    "title": "Dard Dilo Ke",
+    "artist": "Mohammed Irfan",
+    "category": "Sad"
+  },
+  {
+    "id": 134,
+    "title": "Tune Jo Na Kaha",
+    "artist": "Mohit Chauhan",
+    "category": "Sad"
+  },
+  {
+    "id": 135,
+    "title": "Tujhe Bhula Diya",
+    "artist": "Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak",
+    "category": "Sad"
+  },
+  {
+    "id": 136,
+    "title": "Dooriyan",
+    "artist": "Mohit Chauhan",
+    "category": "Sad"
+  },
+  {
+    "id": 137,
+    "title": "Jo Bhi Main",
+    "artist": "Mohit Chauhan",
+    "category": "Sad"
+  },
+  {
+    "id": 138,
+    "title": "Naadaan Parinde",
+    "artist": "A.R. Rahman, Mohit Chauhan",
+    "category": "Sad"
+  },
+  {
+    "id": 139,
+    "title": "Abhi Mujh Mein Kahin",
+    "artist": "Sonu Nigam",
+    "category": "Sad"
+  },
+  {
+    "id": 140,
+    "title": "Kal Ho Naa Ho",
+    "artist": "Sonu Nigam",
+    "category": "Sad"
+  },
+  {
+    "id": 141,
+    "title": "Tanhayee",
+    "artist": "Sonu Nigam",
+    "category": "Sad"
+  },
+  {
+    "id": 142,
+    "title": "Sach Keh Raha Hai",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 143,
+    "title": "Alvida",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 144,
+    "title": "Tadap Tadap",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 145,
+    "title": "Beete Lamhein",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 146,
+    "title": "Maine Dil Se Kaha",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 147,
+    "title": "Awarapan Banjarapan",
+    "artist": "KK",
+    "category": "Sad"
+  },
+  {
+    "id": 148,
+    "title": "Yaara Teri Yaari",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 149,
+    "title": "Tera Zikr",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 150,
+    "title": "Bhula Dunga",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 151,
+    "title": "Hawa Banke",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 152,
+    "title": "Asal Mein",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 153,
+    "title": "Jannat Ve",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 154,
+    "title": "Ek Tarfa",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 155,
+    "title": "Kaash Aisa Hota",
+    "artist": "Darshan Raval",
+    "category": "Sad"
+  },
+  {
+    "id": 156,
+    "title": "Pachtaoge",
+    "artist": "Arijit Singh",
+    "category": "Sad"
+  },
+  {
+    "id": 157,
+    "title": "Filhall",
+    "artist": "B Praak",
+    "category": "Sad"
+  },
+  {
+    "id": 158,
+    "title": "Mann Bharryaa 2.0",
+    "artist": "B Praak",
+    "category": "Sad"
+  },
+  {
+    "id": 159,
+    "title": "Teri Mitti",
+    "artist": "B Praak",
+    "category": "Sad"
+  },
+  {
+    "id": 160,
+    "title": "Qismat",
+    "artist": "Ammy Virk",
+    "category": "Sad"
+  },
+  {
+    "id": 161,
+    "title": "Iktara",
+    "artist": "Kavita Seth, Amitabh Bhattacharya",
+    "category": "Happy"
+  },
+  {
+    "id": 162,
+    "title": "Khaabon Ke Parinday",
+    "artist": "Mohit Chauhan, Alyssa Mendonsa",
+    "category": "Happy"
+  },
+  {
+    "id": 163,
+    "title": "Ilahi",
+    "artist": "Arijit Singh",
+    "category": "Happy"
+  },
+  {
+    "id": 164,
+    "title": "Safarnama",
+    "artist": "Lucky Ali",
+    "category": "Happy"
+  },
+  {
+    "id": 165,
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "category": "Happy"
+  },
+  {
+    "id": 166,
+    "title": "Ek Pal Ka Jeena",
+    "artist": "Lucky Ali",
+    "category": "Happy"
+  },
+  {
+    "id": 167,
+    "title": "Hairat",
+    "artist": "Lucky Ali",
+    "category": "Happy"
+  },
+  {
+    "id": 168,
+    "title": "Aa Chal Ke Tujhe",
+    "artist": "Kishore Kumar",
+    "category": "Happy"
+  },
+  {
+    "id": 169,
+    "title": "Zindagi Ek Safar Hai Suhana",
+    "artist": "Kishore Kumar",
+    "category": "Happy"
+  },
+  {
+    "id": 170,
+    "title": "Musafir Hoon Yaaron",
+    "artist": "Kishore Kumar",
+    "category": "Happy"
+  },
+  {
+    "id": 171,
+    "title": "Phir Se Ud Chala",
+    "artist": "Mohit Chauhan",
+    "category": "Happy"
+  },
+  {
+    "id": 172,
+    "title": "Masakali",
+    "artist": "Mohit Chauhan",
+    "category": "Happy"
+  },
+  {
+    "id": 173,
+    "title": "Matargashti",
+    "artist": "Mohit Chauhan",
+    "category": "Happy"
+  },
+  {
+    "id": 174,
+    "title": "Patakha Guddi",
+    "artist": "Sultana Nooran, Jyoti Nooran",
+    "category": "Happy"
+  },
+  {
+    "id": 175,
+    "title": "Love You Zindagi",
+    "artist": "Jasleen Royal, Amit Trivedi",
+    "category": "Happy"
+  },
+  {
+    "id": 176,
+    "title": "Kinare",
+    "artist": "Mohan Kanan",
+    "category": "Happy"
+  },
+  {
+    "id": 177,
+    "title": "Sham",
+    "artist": "Amit Trivedi, Nikhil D'Souza, Neuman Pinto",
+    "category": "Happy"
+  },
+  {
+    "id": 178,
+    "title": "Dil Dhadakne Do",
+    "artist": "Priyanka Chopra, Farhan Akhtar",
+    "category": "Happy"
+  },
+  {
+    "id": 179,
+    "title": "Senorita",
+    "artist": "Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "category": "Happy"
+  },
+  {
+    "id": 180,
+    "title": "Sooraj Ki Baahon Mein",
+    "artist": "Dominique Cerejo, Clinton Cerejo, Loy Mendonsa",
+    "category": "Happy"
+  },
+  {
+    "id": 181,
+    "title": "Ik Junoon (Paint It Red)",
+    "artist": "Vishal Dadlani, Shankar Mahadevan, Ehsaan Noorani",
+    "category": "Happy"
+  },
+  {
+    "id": 182,
+    "title": "Der Lagi Lekin",
+    "artist": "Shankar Mahadevan",
+    "category": "Happy"
+  },
+  {
+    "id": 183,
+    "title": "Mitwa",
+    "artist": "Shafqat Amanat Ali, Shankar Mahadevan, Caralisa Monteiro",
+    "category": "Happy"
+  },
+  {
+    "id": 184,
+    "title": "Aankhon Mein Teri",
+    "artist": "KK",
+    "category": "Happy"
+  },
+  {
+    "id": 185,
+    "title": "Khuda Jaane",
+    "artist": "KK, Shilpa Rao",
+    "category": "Happy"
+  },
+  {
+    "id": 186,
+    "title": "Dil Kyun Yeh Mera",
+    "artist": "KK",
+    "category": "Happy"
+  },
+  {
+    "id": 187,
+    "title": "Kya Mujhe Pyaar Hai",
+    "artist": "KK",
+    "category": "Happy"
+  },
+  {
+    "id": 188,
+    "title": "Labon Ko",
+    "artist": "KK",
+    "category": "Happy"
+  },
+  {
+    "id": 189,
+    "title": "Haan Tu Hain",
+    "artist": "KK",
+    "category": "Happy"
+  },
+  {
+    "id": 190,
+    "title": "Subhanallah",
+    "artist": "Sreerama Chandra, Shilpa Rao",
+    "category": "Happy"
+  },
+  {
+    "id": 191,
+    "title": "Badtameez Dil",
+    "artist": "Benny Dayal, Shefali Alvares",
+    "category": "Happy"
+  },
+  {
+    "id": 192,
+    "title": "Ghungroo",
+    "artist": "Arijit Singh, Shilpa Rao",
+    "category": "Happy"
+  },
+  {
+    "id": 193,
+    "title": "Nashe Si Chadh Gayi",
+    "artist": "Arijit Singh",
+    "category": "Happy"
+  },
+  {
+    "id": 194,
+    "title": "Ude Dil Befikre",
+    "artist": "Benny Dayal",
+    "category": "Happy"
+  },
+  {
+    "id": 195,
+    "title": "Tera Yaar Hoon Main",
+    "artist": "Arijit Singh",
+    "category": "Happy"
+  },
+  {
+    "id": 196,
+    "title": "Atrangi Yaari",
+    "artist": "Amitabh Bachchan, Farhan Akhtar",
+    "category": "Happy"
+  },
+  {
+    "id": 197,
+    "title": "Jaane Kyun",
+    "artist": "Vishal Dadlani",
+    "category": "Happy"
+  },
+  {
+    "id": 198,
+    "title": "Koi Kahe Kehta Rahe",
+    "artist": "Shankar Mahadevan, Shaan, KK",
+    "category": "Happy"
+  },
+  {
+    "id": 199,
+    "title": "Dil Chahta Hai",
+    "artist": "Shankar Mahadevan",
+    "category": "Happy"
+  },
+  {
+    "id": 200,
+    "title": "Chand Sifarish",
+    "artist": "Shaan, Kailash Kher",
+    "category": "Happy"
+  },
+  {
+    "id": 201,
+    "title": "Behti Hawa Sa Tha Woh",
+    "artist": "Shaan, Shantanu Moitra",
+    "category": "Happy"
+  },
+  {
+    "id": 202,
+    "title": "Aal Izz Well",
+    "artist": "Sonu Nigam, Shaan, Swanand Kirkire",
+    "category": "Happy"
+  },
+  {
+    "id": 203,
+    "title": "Give Me Some Sunshine",
+    "artist": "Suraj Jagan, Sharman Joshi",
+    "category": "Happy"
+  },
+  {
+    "id": 204,
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali, Mohit Chauhan",
+    "category": "Happy"
+  },
+  {
+    "id": 205,
+    "title": "Afreen Afreen",
+    "artist": "Rahat Fateh Ali Khan, Momina Mustehsan",
+    "category": "Happy"
+  }
+]

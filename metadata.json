@@ -1,0 +1,6 @@
+{
+  "name": "Madhuram",
+  "description": "Soft melodious Hindi music player with 2+ minute soothing compositions, custom playlists, Dual Bluetooth audio routing, PIN-protected Private Folder, and background playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
